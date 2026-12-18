@@ -1,0 +1,9 @@
+model,pca,precision,recall,f1,accuracy
+logistic,False,0.16,0.76,0.26,0.73
+forest,False,0.50,0.03,0.06,0.94
+knn,False,0.40,0.03,0.06,0.94
+tree,False,0.25,0.18,0.21,0.92
+logistic,True,0.16,0.76,0.26,0.73
+forest,True,0.50,0.02,0.03,0.94
+knn,True,0.40,0.03,0.06,0.94
+tree,True,0.16,0.11,0.13,0.91
